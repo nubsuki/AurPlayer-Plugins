@@ -1,0 +1,10 @@
+{
+  "name": "Server Sync",
+  "version": "1.0",
+  "description": "Adds a button to playlists that saves them to your own Music Downloader server.",
+  "panel": "panel.html",
+  "serverPaths": [
+    "/api/create-playlist",
+    "/api/tracked_playlists/ack-update"
+  ]
+}

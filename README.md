@@ -6,6 +6,7 @@ Optional plugins for the Rust version of [AurPlayer](https://github.com/nubsuki/
 | --- | --- |
 | [Ad Blocker](adblock) | Filters ads in AurPlayer |
 | [Auto Continue](auto-continue) | Keeps playing without asking if you are still listening |
+| [Server Sync](server-sync) | Saves playlists to your own server (Android only) |
 
 ## Install
 

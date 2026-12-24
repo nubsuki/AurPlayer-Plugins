@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Server Sync</title>
+  <link rel="stylesheet" href="panel.css">
+  <script src="aurplayer.js"></script>
+  <script src="panel.js" defer></script>
+</head>
+<body>
+  <nav>
+    <button id="show-playlists">Playlists</button>
+    <button id="show-settings">Settings</button>
+  </nav>
+  <section id="playlists" hidden>
+    <p id="empty">No playlists sent yet.</p>
+    <button id="update-all">Update all</button>
+    <div id="list"></div>
+  </section>
+  <section id="settings" hidden>
+    <label>Server <input id="server" type="url" placeholder="https://music.example.com" autocapitalize="off" autocomplete="off"></label>
+    <label>Username <input id="username" autocapitalize="off" autocomplete="off"></label>
+    <label>Password <input id="password" type="password" autocomplete="off"></label>
+    <button id="save">Save</button>
+    <span id="message" role="status"></span>
+  </section>
+
+  <template id="row">
+    <div class="playlist">
+      <div>
+        <b></b>
+        <span></span>
+      </div>
+      <button class="update">
+        <svg viewBox="0 0 24 24"><path d="M12 4V1L8 5l4 4V6a6 6 0 0 1 5.2 9l1.5 1.5A8 8 0 0 0 12 4zm0 14a6 6 0 0 1-5.2-9L5.3 7.5A8 8 0 0 0 12 20v3l4-4-4-4v3z"/></svg>
+      </button>
+    </div>
+  </template>
+</body>
+</html>
