@@ -1,0 +1,32 @@
+{
+  "name": "Ad Blocker",
+  "version": "1.0.0",
+  "description": "Filters ads in AurPlayer.",
+  "script": "main.js",
+  "panel": "panel.html",
+  "hosts": [
+    "raw.githubusercontent.com"
+  ],
+  "details": [
+    {
+      "label": "Engine",
+      "value": "Brave adblock-rust 0.14.0"
+    },
+    {
+      "label": "Filter lists",
+      "value": "uBlock filters, uBlock unbreak"
+    },
+    {
+      "label": "Scriptlets",
+      "value": "uBlock Origin 1.78.0"
+    },
+    {
+      "label": "Active rules",
+      "value": "7"
+    },
+    {
+      "label": "Lists updated",
+      "value": "2026-12-23, 01:26:44"
+    }
+  ]
+}

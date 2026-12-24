@@ -1,0 +1,17 @@
+# AurPlayer Plugins
+
+Optional plugins for the Rust version of [AurPlayer](https://github.com/nubsuki/AurPlayer-Rust), a desktop app for YouTube Music. They do not work in the older Electron version.
+
+| Plugin | What it does |
+| --- | --- |
+| [Ad Blocker](adblock) | Filters ads in AurPlayer |
+| [Auto Continue](auto-continue) | Keeps playing without asking if you are still listening |
+
+## Install
+
+1. [Download all plugins](https://github.com/nubsuki/AurPlayer-Plugins/releases/latest/download/AurPlayer-Plugins.zip) and extract the zip.
+2. In AurPlayer, open **Options > Plugins**.
+3. Drag in the folder of each plugin you want, for example `adblock`.
+
+> [!WARNING]
+> A plugin can see and do anything on the YouTube Music page, including in your signed-in account. Only install plugins you trust.

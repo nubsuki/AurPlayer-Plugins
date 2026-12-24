@@ -1,0 +1,5 @@
+:root { color-scheme: dark; }
+body { display: flex; align-items: center; gap: 12px; margin: 0; padding: 2px; color: #a1a1aa; font: 12px "Segoe UI", system-ui, sans-serif; }
+button { padding: 6px 12px; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 6px; background: rgba(255, 255, 255, 0.06); color: #f0f0ff; font: inherit; cursor: pointer; }
+button:hover { background: rgba(255, 255, 255, 0.12); }
+button:disabled { opacity: 0.5; cursor: default; }

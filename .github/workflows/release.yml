@@ -1,0 +1,28 @@
+# Makes a draft release with all plugins in one zip. Start it by hand: Actions > Release plugins > Run workflow.
+name: Release plugins
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version, for example 1.2.0
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      # AurPlayer does not use subfolders, so leave out the build files.
+      - name: Zip the plugins
+        run: git archive -o AurPlayer-Plugins.zip HEAD */ ':!*/source/*'
+
+      - name: Make a draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version }}
+        run: gh release create --draft "v$VERSION" AurPlayer-Plugins.zip --target "$GITHUB_SHA" --title "Plugins $VERSION" --notes ""

@@ -1,0 +1,20 @@
+[package]
+name = "engine"
+version = "0.14.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Brave's ad-blocking engine as WebAssembly, for the adblock plugin"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+adblock = "=0.14.0"
+serde_json = "1"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
