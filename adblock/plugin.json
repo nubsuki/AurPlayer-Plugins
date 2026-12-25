@@ -2,6 +2,7 @@
   "name": "Ad Blocker",
   "version": "1.0.0",
   "description": "Filters ads in AurPlayer.",
+  "icon": "icon.svg",
   "script": "main.js",
   "panel": "panel.html",
   "hosts": [

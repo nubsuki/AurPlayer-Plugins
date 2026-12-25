@@ -2,6 +2,7 @@
   "name": "Server Sync",
   "version": "1.0",
   "description": "Adds a button to playlists that saves them to your own Music Downloader server.",
+  "icon": "icon.svg",
   "panel": "panel.html",
   "serverPaths": [
     "/api/create-playlist",

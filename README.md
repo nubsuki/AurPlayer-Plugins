@@ -6,6 +6,7 @@ Optional plugins for the Rust version of [AurPlayer](https://github.com/nubsuki/
 | --- | --- |
 | [Ad Blocker](adblock) | Filters ads in AurPlayer |
 | [Auto Continue](auto-continue) | Keeps playing without asking if you are still listening |
+| [Clean UI](clean-ui) | Hides the "Open App" buttons and the offers to buy Premium |
 | [Server Sync](server-sync) | Saves playlists to your own server (Android only) |
 
 ## Install
@@ -16,3 +17,5 @@ Optional plugins for the Rust version of [AurPlayer](https://github.com/nubsuki/
 
 > [!WARNING]
 > A plugin can see and do anything on the YouTube Music page, including in your signed-in account. Only install plugins you trust.
+
+Icons: [Material Symbols](https://github.com/google/material-design-icons) by Google, Apache License 2.0.
