@@ -1,12 +1,9 @@
-# Makes a draft release with all plugins in one zip. Start it by hand: Actions > Release plugins > Run workflow.
+# Makes a draft release with a zip for each plugin. Start it by hand: Actions > Release plugins > Run workflow.
+# The versions come from each `plugin.json`. The release is named after the date.
 name: Release plugins
 
 on:
   workflow_dispatch:
-    inputs:
-      version:
-        description: Version, for example 1.2.0
-        required: true
 
 permissions:
   contents: write
@@ -19,10 +16,17 @@ jobs:
 
       # AurPlayer does not use subfolders, so leave out the build files.
       - name: Zip the plugins
-        run: git archive -o AurPlayer-Plugins.zip HEAD */ ':!*/source/*'
+        run: |
+          mkdir "$RUNNER_TEMP/zips"
+          for plugin in */; do
+            version="$(jq -er .version "$plugin/plugin.json")"
+            git archive -o "$RUNNER_TEMP/zips/${plugin%/}-$version.zip" HEAD "$plugin" ':!*/source/*'
+            jq -r '"- **\(.name)** \(.version)"' "$plugin/plugin.json" >> "$RUNNER_TEMP/notes.md"
+          done
 
       - name: Make a draft release
         env:
           GH_TOKEN: ${{ github.token }}
-          VERSION: ${{ inputs.version }}
-        run: gh release create --draft "v$VERSION" AurPlayer-Plugins.zip --target "$GITHUB_SHA" --title "Plugins $VERSION" --notes ""
+        run: |
+          date="$(date +%Y.%m.%d)"
+          gh release create --draft "$date" "$RUNNER_TEMP"/zips/*.zip --target "$GITHUB_SHA" --title "Plugins $date" --notes-file "$RUNNER_TEMP/notes.md"

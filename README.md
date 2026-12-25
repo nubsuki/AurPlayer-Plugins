@@ -11,9 +11,9 @@ Optional plugins for the Rust version of [AurPlayer](https://github.com/nubsuki/
 
 ## Install
 
-1. [Download all plugins](https://github.com/nubsuki/AurPlayer-Plugins/releases/latest/download/AurPlayer-Plugins.zip) and extract the zip.
+1. Download the zip of each plugin you want from [Releases](https://github.com/nubsuki/AurPlayer-Plugins/releases/latest).
 2. In AurPlayer, open **Options > Plugins**.
-3. Drag in the folder of each plugin you want, for example `adblock`.
+3. Drag in each zip. You do not need to extract it. This needs AurPlayer 1.1.0 or newer.
 
 > [!WARNING]
 > A plugin can see and do anything on the YouTube Music page, including in your signed-in account. Only install plugins you trust.
