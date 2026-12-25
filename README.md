@@ -6,7 +6,7 @@ Optional plugins for the Rust version of [AurPlayer](https://github.com/nubsuki/
 | --- | --- |
 | [Ad Blocker](adblock) | Filters ads in AurPlayer |
 | [Auto Continue](auto-continue) | Keeps playing without asking if you are still listening |
-| [Clean UI](clean-ui) | Hides the "Open App" buttons and the offers to buy Premium, and adds a like button on phones |
+| [Clean UI](clean-ui) | Made for Android. Hides the "Open App" buttons and the offers to buy Premium, and adds a like button |
 | [Server Sync](server-sync) | Saves playlists to your own server. You need to run [Music Downloader](https://github.com/nubsuki/music-downloader) |
 
 ## Install
