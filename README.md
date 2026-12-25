@@ -1,6 +1,6 @@
 # AurPlayer Plugins
 
-Optional plugins for the Rust version of [AurPlayer](https://github.com/nubsuki/AurPlayer-Rust), a desktop app for YouTube Music. They do not work in the older Electron version.
+Optional plugins for AurPlayer, an app for YouTube Music on [Windows](https://github.com/nubsuki/AurPlayer-Rust) and [Android](https://github.com/nubsuki/AurPlayer-Android). They do not work in the older Electron version.
 
 | Plugin | What it does |
 | --- | --- |
