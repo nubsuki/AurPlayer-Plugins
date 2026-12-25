@@ -1,6 +1,6 @@
 {
   "name": "Clean UI",
   "version": "1.0",
-  "description": "Hides the \"Open App\" buttons and the offers to buy Premium.",
+  "description": "Hides the \"Open App\" buttons and the offers to buy Premium, and adds a like button to the player.",
   "icon": "icon.svg"
 }

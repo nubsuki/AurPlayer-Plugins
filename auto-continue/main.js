@@ -1,3 +1,5 @@
+// Stops YouTube Music from asking if you are still listening.
+
 // YouTube Music asks when this time of the last click or key press is too old.
 setInterval(() => {
   if (window._lact) window._lact = Date.now();
