@@ -15,6 +15,10 @@ Optional plugins for the Rust version of [AurPlayer](https://github.com/nubsuki/
 2. In AurPlayer, open **Options > Plugins**.
 3. Drag in each zip. You do not need to extract it. This needs AurPlayer 1.1.0 or newer.
 
+## Update
+
+Download the new zip and install it the same way. It replaces the old version and keeps your settings, so do not uninstall the plugin first. Uninstalling deletes its settings.
+
 > [!WARNING]
 > A plugin can see and do anything on the YouTube Music page, including in your signed-in account. Only install plugins you trust.
 
