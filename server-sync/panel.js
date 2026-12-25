@@ -82,4 +82,4 @@ async function start() {
 }
 
 if (aurplayer.tell) start();
-else document.body.textContent = "This plugin needs the newest AurPlayer for Android.";
+else document.body.textContent = "This plugin needs the newest version of AurPlayer.";

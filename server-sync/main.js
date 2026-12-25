@@ -1,8 +1,6 @@
 // Adds a button to playlists. It asks your server to download or update them.
-if (!aurplayer.onTell) {
-  aurplayer.setStatus("This plugin needs AurPlayer for Android.");
-  return;
-}
+// Older apps cannot do this. The card says so.
+if (!aurplayer.onTell) return;
 
 const STORAGE_KEY = "aurplayer-server-sync-playlists";
 // Playlists that your server can read. Mixes and Liked Music are personal.
@@ -166,6 +164,11 @@ style.textContent = `
 .aurplayer-sync.busy svg { animation: aurplayer-sync 1s linear infinite reverse; }
 @keyframes aurplayer-sync { to { transform: rotate(360deg); } }
 .aurplayer-sync-message { position: fixed; bottom: 148px; left: 16px; right: 16px; z-index: 10000; padding: 12px 16px; border-radius: 8px; background: #fff; color: #111; font: 14px Roboto, sans-serif; }
+/* Computers have more space. */
+@media (min-width: 800px) {
+  #action-buttons > .aurplayer-sync { margin-left: 8px; }
+  .aurplayer-sync-message { bottom: 88px; left: 50%; right: auto; transform: translateX(-50%); }
+}
 `;
 
 document.addEventListener("DOMContentLoaded", () => {
